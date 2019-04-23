@@ -16,10 +16,10 @@ _As of Godot 3.1:_
 * a. find the node in the scene tree, hide it
 * b. find the node in the scene tree, hide it
 * c. find the button in the scene tree, emit its pressed signal
+* d. see editorplugin, editorinterface, and editorfilesystem, chech their signals and how you get from one to the other
+* e. This is discussed separately in 
 
 _As of Godot 3.2:_
 
 * a, b and c could be simplified by disabling some features using the new native options : See https://godotengine.org/article/godot-32-will-allow-disabling-editor-features
 
-* d. see editorplugin, editorinterface, and editorfilesystem, chech their signals and how you get from one to the other
-* e. This is discussed separately in 
