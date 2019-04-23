@@ -1,7 +1,7 @@
 # Welcome screen
 
 * **AGS welcomes you with a list of previsouly-edited games.** An unknown game can be opened by clciking on "Open previously-created game"; This adds the game to the list but instantly opens it.
-* **Godot welcomes you with a list of previously-edited projects. **If you need to open a project that you never opened before, you need to click on "import". The project is now in the list. _Then _you still need to click on Open to actually open it.
+* **Godot welcomes you with a list of previously-edited projects.** If you need to open a project that you never opened before, you need to click on "import". The project is now in the list. _Then _you still need to click on Open to actually open it.
 
 # AGS single game tree versus Godot's double tree
 
