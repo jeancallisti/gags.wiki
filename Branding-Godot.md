@@ -41,6 +41,15 @@ The icon appears in two places:
 * godot/platform\android\java\res\drawable-nodpi\icon.png
 * godot/platform\windows\godot.ico
 
+# Text
 
+editor_node.cpp, line 182 : 
 
+`	// String title = appname.empty() ? String(VERSION_FULL_NAME) : String(VERSION_NAME + String(" - ") + appname);`
+	`String title = String(String("Adventure Game Studio - Powered by Godot Engine - ") + appname);`
+
+project_manager.cpp, line 1908 : 
+
+`	// OS::get_singleton()->set_window_title(VERSION_NAME + String(" - ") + TTR("Project Manager") + " - " + cp + " 2007-2019 Juan Linietsky, Ariel Manzur & Godot Contributors");`
+	`OS::get_singleton()->set_window_title("Adventure Game Studio - Powered by Godot Engine");`
 
