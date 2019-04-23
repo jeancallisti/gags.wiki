@@ -25,21 +25,21 @@ The icon appears in two places:
 **Godot has a custom way of generating pictograms:** During compilation, it preprocesses the .png file containing the image, then turns it into a .svg file. Therefore, only the .png files need be edited.
 
 **Here is a list** of files to edit before recompiling:
-godot/icon.png
-godot/logo.png
-godot/main\app_icon.png
-godot/main\splash.png
-godot/main\splash_editor.png
-godot/misc\dist\project_icon.svg or .png
-godot/misc\dist\uwp_template\Assets\SplashScreen.scale-100.png
-godot/misc\dist\uwp_template\Assets\Square150x150Logo.scale-100.png
-godot/misc\dist\uwp_template\Assets\Square310x310Logo.scale-100.png
-godot/misc\dist\uwp_template\Assets\Square44x44Logo.scale-100.png
-godot/misc\dist\uwp_template\Assets\Square71x71Logo.scale-100.png
-godot/misc\dist\uwp_template\Assets\StoreLogo.scale-100.png
-godot/misc\dist\uwp_template\Assets\Wide310x150Logo.scale-100.png
-godot/platform\android\java\res\drawable-nodpi\icon.png
-godot/platform\windows\godot.ico
+* godot/icon.png
+* godot/logo.png
+* godot/main\app_icon.png
+* godot/main\splash.png
+* godot/main\splash_editor.png
+* godot/misc\dist\project_icon.svg or .png
+* godot/misc\dist\uwp_template\Assets\SplashScreen.scale-100.png
+* godot/misc\dist\uwp_template\Assets\Square150x150Logo.scale-100.png
+* godot/misc\dist\uwp_template\Assets\Square310x310Logo.scale-100.png
+* godot/misc\dist\uwp_template\Assets\Square44x44Logo.scale-100.png
+* godot/misc\dist\uwp_template\Assets\Square71x71Logo.scale-100.png
+* godot/misc\dist\uwp_template\Assets\StoreLogo.scale-100.png
+* godot/misc\dist\uwp_template\Assets\Wide310x150Logo.scale-100.png
+* godot/platform\android\java\res\drawable-nodpi\icon.png
+* godot/platform\windows\godot.ico
 
 
 
