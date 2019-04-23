@@ -7,9 +7,9 @@
 
 Godot works with a double tree structure:
 1. On disk : the resources panel (**file system panel**)
-1. In memory : the viewport tree (i.e. the **scene tree **in most cases)
+1. In memory : the viewport tree (i.e. the **scene tree** in most cases)
 
-**When double-clicking on a file in the resources/filesystem panel, **Godot tries to **open **it for _editing_, as a default editor:
+**When double-clicking on a file in the resources/filesystem panel** , Godot tries to **open** it for _editing_, as a default editor:
 * If it's a text or code file, then Godot acts as a text editor. 
 * If it's an image file, then Godot opens it as an image viewer.
 * If it's a scene file (.tscn), then Godot loads the scene into the "scene tree" panel.
