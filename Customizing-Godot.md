@@ -13,6 +13,8 @@ These concepts (character, room, object, hotspot, region) have proven their rele
 
 _As of Godot 3.1:_
 
+Install the "**Editor debugger**" (from the Godot assets library) to manipulate the Editor scene tree. Then:
+
 * a. find the node in the scene tree, hide it
 * b. find the node in the scene tree, hide it
 * c. find the button in the scene tree, emit its pressed signal
