@@ -3,19 +3,23 @@ These concepts (character, room, object, hotspot, region) have proven their rele
 
 **These are the basic questions that we want to address:**
 
-a. Hide some arbitrary buttons in the Godot UI
-b. Hide some menu entries in the Godot top-screen menus
-c. switch from 2d view to scene view and vice versa through code
-d. Detect the opening of a file from the "File system" panel, and run a custom action in response (or block the opening of the file in Godot altogether)
-e. Hide some nodes in the Scene hierarchy. Only in the editor (for readability), not in the actual game!
+* a. Hide some arbitrary buttons in the Godot UI
+* b. Hide some menu entries in the Godot top-screen menus
+* c. switch from 2d view to scene view and vice versa through code
+* d. Detect the opening of a file from the "File system" panel, and run a custom action in response (or block the opening of the file in Godot altogether)
+* e. Hide some nodes in the Scene hierarchy. Only in the editor (for readability), not in the actual game!
 
 **Solutions:**
-_As of Godot 3.1:_
-a. find the node in the scene tree, hide it
-b. find the node in the scene tree, hide it
-c. find the button in the scene tree, emit its pressed signal
-_As of Godot 3.2:_
-a, b and c could be simplified by disabling some features using the new native options : See https://godotengine.org/article/godot-32-will-allow-disabling-editor-features
 
-d. see editorplugin, editorinterface, and editorfilesystem, chech their signals and how you get from one to the other
-e. This is discussed separately in 
+_As of Godot 3.1:_
+
+* a. find the node in the scene tree, hide it
+* b. find the node in the scene tree, hide it
+* c. find the button in the scene tree, emit its pressed signal
+
+_As of Godot 3.2:_
+
+* a, b and c could be simplified by disabling some features using the new native options : See https://godotengine.org/article/godot-32-will-allow-disabling-editor-features
+
+* d. see editorplugin, editorinterface, and editorfilesystem, chech their signals and how you get from one to the other
+* e. This is discussed separately in 
