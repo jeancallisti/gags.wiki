@@ -17,7 +17,7 @@ _As of Godot 3.1:_
 * b. find the node in the scene tree, hide it
 * c. find the button in the scene tree, emit its pressed signal
 * d. see editorplugin, editorinterface, and editorfilesystem, chech their signals and how you get from one to the other
-* e. This is discussed separately in 
+* e. This is discussed separately in ["Hiding editor nodes"](Hiding-Nodes)
 
 _As of Godot 3.2:_
 
